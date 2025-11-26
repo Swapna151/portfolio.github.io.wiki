@@ -28,3 +28,15 @@
 💼 It forms a strong foundation for software engineering roles and technical interviews.
 
 ---
+
+## 
+## ⚙ Summary of Advanced Data Structures and Algorithms Studied
+
+I have explored several advanced concepts that strengthen efficient problem-solving, including  
+self-balancing structures like *AVL Trees* and *2–3 Trees*, as well as powerful query-based  
+structures such as *Segment Trees* and *Fenwick Trees. I’ve also worked with **Heaps*,  
+*Skip Lists, and **Lookup Tables* for optimized data access and priority operations.
+
+On the algorithmic side, I’ve studied major *sorting techniques* (Quick Sort, Merge Sort,  
+Heap Sort, and non-comparison sorts) and essential *graph algorithms* such as *Dijkstra*,  
+*Bellman–Ford, and **Floyd–Warshall* for computing efficient shortest paths.
