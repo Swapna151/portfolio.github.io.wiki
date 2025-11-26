@@ -30,13 +30,28 @@
 ---
 
 ## 
-## ⚙ Summary of Advanced Data Structures and Algorithms Studied
+## ⚙ What Data Structures and Algorithms Have You Studied?
 
-I have explored several advanced concepts that strengthen efficient problem-solving, including  
-self-balancing structures like *AVL Trees* and *2–3 Trees*, as well as powerful query-based  
-structures such as *Segment Trees* and *Fenwick Trees. I’ve also worked with **Heaps*,  
-*Skip Lists, and **Lookup Tables* for optimized data access and priority operations.
+Your learning covers several advanced structures and foundational algorithms used in high-performance computing:
 
-On the algorithmic side, I’ve studied major *sorting techniques* (Quick Sort, Merge Sort,  
-Heap Sort, and non-comparison sorts) and essential *graph algorithms* such as *Dijkstra*,  
-*Bellman–Ford, and **Floyd–Warshall* for computing efficient shortest paths.
+### 🧱 Data Structures
+- *Trees & Tries* — hierarchical structures for fast search.
+- *AVL Tree* — self-balancing binary search tree.
+- *2–3 Tree* — multi-way balanced search tree.
+- *Segment Tree* — efficient for range queries and updates.
+- *Fenwick Tree (Binary Indexed Tree)* — fast prefix sum operations.
+- *Lookup Table* — direct-access structure for constant-time retrieval.
+- *Heaps* — priority-based structure used in scheduling and graphs.
+- *Skip List* — probabilistic layered structure with near-logarithmic performance.
+
+### 🔧 Sorting Techniques
+- *Quick Sort*  
+- *Merge Sort*  
+- *Heap Sort*  
+- *Counting / Radix / Bucket Sort*  
+- *Insertion, Selection, Bubble Sort*
+
+### 🛣 Graph Algorithms
+- *Dijkstra’s Algorithm* — shortest paths with non-negative weights.  
+- *Bellman–Ford Algorithm* — handles negative weights and detects cycles.  
+- *Floyd–Warshall Algorithm* — computes all-pair shortest paths.
